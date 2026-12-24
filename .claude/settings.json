@@ -75,7 +75,13 @@
       "Bash(git branch -D *)",
       "Bash(railway *)",
       "Bash(npx *railway*)",
-      "Bash(python* -m app.scripts.purge*)"
+      "Bash(python* -m app.scripts.purge*)",
+      "Bash(sh -c *railway*)",
+      "Bash(bash -*c *railway*)",
+      "Bash(npm x *railway*)",
+      "Bash(npm * exec *railway*)",
+      "Bash(npm exec *railway*)",
+      "Bash(*python* -m app.scripts.reencrypt*)"
     ]
   }
 }
