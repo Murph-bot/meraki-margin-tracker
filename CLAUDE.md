@@ -14,6 +14,7 @@ after VAT, processor fees, ΕΦΚΑ contributions, income tax and expenses. See 
 
 ## Commands
 
+- `bash scripts/check.sh` before a PR. CI runs the same script.
 - Backend (from `backend/`): `pip install -r requirements-dev.txt`, `python -m app`, `pytest`
 - Frontend (from `frontend/`): `npm ci`, `npm run dev`, `npm test`, `npm run build`
 
@@ -25,4 +26,4 @@ after VAT, processor fees, ΕΦΚΑ contributions, income tax and expenses. See 
 - Money is computed in one place (`tax_engine.py` / `margin_calculator.py`); do not recompute in routers or UI.
 - Stripe keys are read-only restricted keys, encrypted at rest. Never log them.
 - UI strings go through i18next in both Greek and English.
-- Run `/verify` before reporting work done.
+- Use the `verify` skill before reporting work done.
